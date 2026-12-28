@@ -1,0 +1,12 @@
+# Standalone and future plugin build products
+/build/
+**/__pycache__/
+*.pyc
+*.o
+*.exe
+*.vst3
+experiments/bloom_trial/trial
+experiments/bloom_trial/probe
+experiments/bloom_trial/results/*.wav
+experiments/bloom_trial/results/*.npy
+experiments/bloom_trial/results/*.png
