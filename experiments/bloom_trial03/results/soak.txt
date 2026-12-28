@@ -1,0 +1,12 @@
+mode 0 48000 Hz 75 seconds; exact stereo, finite, reset verified
+mode 0 96000 Hz 30 seconds; exact stereo, finite, reset verified
+mode 0 44100 Hz 12 seconds; exact stereo, finite, reset verified
+mode 1 48000 Hz 75 seconds; exact stereo, finite, reset verified
+mode 1 96000 Hz 30 seconds; exact stereo, finite, reset verified
+mode 1 44100 Hz 12 seconds; exact stereo, finite, reset verified
+mode 2 48000 Hz 75 seconds; exact stereo, finite, reset verified
+mode 2 96000 Hz 30 seconds; exact stereo, finite, reset verified
+mode 2 44100 Hz 12 seconds; exact stereo, finite, reset verified
+mode 3 48000 Hz 75 seconds; exact stereo, finite, reset verified
+mode 3 96000 Hz 30 seconds; exact stereo, finite, reset verified
+mode 3 44100 Hz 12 seconds; exact stereo, finite, reset verified

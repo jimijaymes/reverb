@@ -15,3 +15,6 @@ experiments/bloom_trial02/trial02
 experiments/bloom_trial02/adc_probe
 experiments/bloom_trial02/results/*.wav
 experiments/bloom_trial02/results/*.raw
+
+experiments/bloom_trial03/bench
+experiments/bloom_trial03/soak

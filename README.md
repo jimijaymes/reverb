@@ -28,3 +28,11 @@ The audio renders are generated locally and not checked into the repository. The
 - [Control measurements](experiments/bloom_trial02/results/control_measurements.csv) and [ADC measurements](experiments/bloom_trial02/results/adc_measurements.csv)
 
 Adds independent high- and low-frequency loop damping, input diffusion coefficient control and bypassable vintage conversion. Trial 01 remains intact for exact regression tests.
+
+## DSP research: Trial 03 — exact CPU optimization
+
+- [Optimized DSP core](experiments/bloom_trial03/BloomTrial3.hpp) (recommended starting point for integration)
+- [Optimization design and results](experiments/bloom_trial03/README.md)
+- [24 interleaved CPU comparisons](experiments/bloom_trial03/results/cpu_comparison.csv) and [extended exact-output tests](experiments/bloom_trial03/results/soak.txt)
+
+Batched modulation, specialized fixed-delay paths, masked delay-buffer wrap and batched FDN damping reduce CPU while preserving Trial 02 sample output at all tested settings. The reference engine remains available for regression testing.
