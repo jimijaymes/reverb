@@ -19,3 +19,12 @@ make run
 ```
 
 The audio renders are generated locally and not checked into the repository. The DSP is an experimental core, not a production VST3: gain calibration, real-time automation, UI, host integration and listening tests with guitars remain to be completed.
+
+## DSP research: Trial 02 — damping and optional converter coloration
+
+- [Control design and measured outcomes](experiments/bloom_trial02/README.md)
+- [Updated standalone DSP](experiments/bloom_trial02/BloomTrial2.hpp)
+- [Generic optional ADC stage](experiments/bloom_trial02/VintageAdc.hpp)
+- [Control measurements](experiments/bloom_trial02/results/control_measurements.csv) and [ADC measurements](experiments/bloom_trial02/results/adc_measurements.csv)
+
+Adds independent high- and low-frequency loop damping, input diffusion coefficient control and bypassable vintage conversion. Trial 01 remains intact for exact regression tests.

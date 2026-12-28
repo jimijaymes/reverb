@@ -10,3 +10,8 @@ experiments/bloom_trial/probe
 experiments/bloom_trial/results/*.wav
 experiments/bloom_trial/results/*.npy
 experiments/bloom_trial/results/*.png
+
+experiments/bloom_trial02/trial02
+experiments/bloom_trial02/adc_probe
+experiments/bloom_trial02/results/*.wav
+experiments/bloom_trial02/results/*.raw
